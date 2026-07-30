@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en" id="html-root">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  
+  <!-- ═══ PRIMARY SEO ═══ -->
+  <title>Desiti Srishant — Expert Software Designer & Web Developer | Pokhara, Nepal</title>
+  
+  <!-- ═══ STRUCTURED DATA (JSON-LD) ═══ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Purnima KC",
+    "alternateName": "Purnima K.C.",
+    "jobTitle": "Aspiring Software Designer & Web Developer",
+    "description": "Aspiring software designer and web developer from Pokhara, Nepal. +2 Science student passionate about UI/UX and building digital experiences.",
+    "url": "https://purnimakc.netlify.app",
+    "image": "https://purnimakc.netlify.app/images/profile.jpg",
+    "email": "kcpurnima431@gmail.com",
+    "telephone": "+977-970-695-2722",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Pokhara",
+      "addressRegion": "Gandaki Pradesh",
+      "addressCountry": "NP"
+    },
+    "sameAs": [
+      "https://www.facebook.com/purnima.kc.359318",
+      "https://www.instagram.com/apeshyakc/"
+    ],
+    "knowsAbout": ["Web Development","UI/UX Design","React","Content Writing","Mechatronics","Backend Development","Python"],
+    "alumniOf": {
+      "@type": "EducationalOrganization",
+      "name": "Pokhara, Nepal"
+    }
+  }
+  </script>
+ 
+  <!-- ═══ FONTS ═══ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+ 
+  <!-- ═══ FAVICON (inline SVG) ═══ -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>" />
+ 
+</head>
+<body>
+
+  <!-- Blobs -->
+  <div id="blobs" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- Scroll progress -->
+  <div id="scroll-bar" role="progressbar" aria-label="Page scroll progress"></div>
+
+  <!-- ══════════════════════ NAVBAR ══════════════════════ -->
+  <header>
+    <nav id="navbar" aria-label="Main navigation">
+      <a class="nav-logo" href="#hero">✦ Desiti<span>.</span></a>
+
+      <ul class="nav-links-wrap" role="list">
+        <li><a href="#about"        class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills"       class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects"     class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#achievements" class="nav-link" data-section="achievements">Awards</a></li>
+        <li><a href="#contact"      class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <div class="socials fade-up d4">
+          <a href="resume.pdf" target="_blank" rel="noopener noreferrer"
+             class="social-btn glass" aria-label="Visit Desiti Srishant's Resume profile">
+            <i class="fa-solid fa-eye fa-beat fa-xl"></i>
+            Resume
+          </a>
+        </div>
+      <div class="nav-right">
+        </a>
+        <button id="theme-toggle" class="nav-icon-btn" aria-label="Toggle dark/light theme" onclick="toggleTheme()">🌙</button>
+        <button id="hamburger"    class="nav-icon-btn" aria-label="Open menu" onclick="toggleMenu()">☰</button>
+      </div>
+    </nav>
+
+    <!-- Mobile menu -->
+    <nav id="mobile-menu" aria-label="Mobile navigation">
+      <a href="#about"        class="nav-link" data-section="about"        onclick="closeMenu()">About</a>
+      <a href="#skills"       class="nav-link" data-section="skills"       onclick="closeMenu()">Skills</a>
+      <a href="#projects"     class="nav-link" data-section="projects"     onclick="closeMenu()">Projects</a>
+      <a href="#achievements" class="nav-link" data-section="achievements" onclick="closeMenu()">Awards</a>
+      <a href="#contact"      class="nav-link" data-section="contact"      onclick="closeMenu()">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ══════════════════════ HERO ══════════════════════ -->
+    <section id="hero" aria-labelledby="hero-heading">
+      <div class="hero-inner container">
+
+        <div class="hero-text">
+          <div class="available-pill fade-up d1">
+            <span class="available-dot"></span>
+            Ready to collaborate on your next project!
+          </div>
+          <h1 id="hero-heading" class="hero-name fade-up d2">
+            Hi, I'm <span class="gradient-text">Desiti Srishant</span>
+          </h1>
+          <p class="typewriter-line fade-up d3" aria-label="I am a web developer and Web designer">
+            A <span class="typewriter-text" id="typed-text" aria-hidden="true"></span><span class="cursor" aria-hidden="true">|</span>
+          </p>
+          <p class="hero-desc fade-up d4">
+            BTech CSE, student from <strong>📍 Nuapentho, Odisha</strong> —
+            crafting thoughtful software and beautiful digital experiences.
+          </p>
+          <div class="hero-btns fade-up d5">
+            <a href="#projects" class="grad-btn">View Projects →</a>
+            <a href="mailto:desitisrishant@gmail.com" class="outline-btn">✉ Email Me</a>
+          </div>
+        </div>
+
+        <div class="hero-photo fade-up d2">
+          <div class="photo-wrapper">
+            <div class="photo-ring" aria-hidden="true"></div>
+            <div class="photo-gap" aria-hidden="true"></div>
+            <div class="photo-circle">
+              <img src="images/profile.jpeg"
+                   alt="Purnima KC — aspiring software designer from Pokhara, Nepal"
+                   width="280" height="280"
+                   fetchpriority="high" />
+            </div>
+            <div class="open-badge glass">
+              <span class="open-dot"></span> Active now
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="scroll-hint" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════ ABOUT ══════════════════════ -->
+    <section id="about" aria-labelledby="about-heading">
+      <div class="about-inner container">
+
+        <div class="about-photo-wrap fade-up">
+          <div class="about-photo-frame glass">
+            <img src="images/lake.jpeg"
+                 alt="Purnima KC at Phewa Lake, Pokhara, Nepal"
+                 width="360" height="480"
+                 loading="lazy" />
+          </div>
+          <div class="about-photo-deco" aria-hidden="true"></div>
+          <div class="location-chip glass">
+            📍 <strong style="font-size:.78rem">Nuapentho, Odisha</strong>
+          </div>
+        </div>
+
+        <div class="fade-up d2">
+          <span class="section-label">About Me</span>
+          <h2 id="about-heading" class="section-heading">
+            Curious builder,<br /><span class="gradient-text">lifelong learner</span>
+          </h2>
+          <p class="section-sub" style="margin-bottom:.85rem">
+            I'm a BTech CSE student from Roland institute of technology, with a deep passion for software engineering and human-centred design. I believe great code and great design are inseparable — each one makes the other shine.
+          </p>
+          <p class="section-sub" style="margin-bottom:1.75rem">
+             I love turning ideas into polished digital experiences that feel as good as they look.
+          </p>
+          <div class="about-chips">
+            <span class="chip"><span class="dot">📍</span> Nuapentho, Odisha</span>
+            <span class="chip"><span class="dot">🎓</span> BTech CSE Student</span>
+            <span class="chip"><span class="dot">💻</span> Software Developer</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════ SKILLS ══════════════════════ -->
+    <section id="skills" aria-labelledby="skills-heading">
+      <div class="container" style="text-align:center">
+        <span class="section-label fade-up">What I Know</span>
+        <h2 id="skills-heading" class="section-heading fade-up d1">Skills &amp; <span class="gradient-text">Tools</span></h2>
+      </div>
+      <div class="skills-grid container">
+        <div class="skill-card glass fade-up"><div class="skill-header"><div class="skill-left"><div class="skill-icon">🎨</div><span class="skill-name">HTML &amp; CSS</span></div><span class="skill-pct">88%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" data-width="88"></div></div></div>
+        <div class="skill-card glass fade-up d1"><div class="skill-header"><div class="skill-left"><div class="skill-icon">⚡</div><span class="skill-name">JavaScript</span></div><span class="skill-pct">75%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" data-width="75"></div></div></div>
+        <div class="skill-card glass fade-up d2"><div class="skill-header"><div class="skill-left"><div class="skill-icon">🐍</div><span class="skill-name">Python</span></div><span class="skill-pct">70%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" data-width="70"></div></div></div>
+        <div class="skill-card glass fade-up d3"><div class="skill-header"><div class="skill-left"><div class="skill-icon">⚛️</div><span class="skill-name">React</span></div><span class="skill-pct">72%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" data-width="72"></div></div></div>
+        <div class="skill-card glass fade-up d1"><div class="skill-header"><div class="skill-left"><div class="skill-icon">✏️</div><span class="skill-name">UI/UX Design</span></div><span class="skill-pct">82%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" data-width="82"></div></div></div>
+        <div class="skill-card glass fade-up d2"><div class="skill-header"><div class="skill-left"><div class="skill-icon">🌿</div><span class="skill-name">Git &amp; GitHub</span></div><span class="skill-pct">78%</span></div><div class="skill-bar-bg"><div class="skill-bar-fill" data-width="78"></div></div></div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════ PROJECTS ══════════════════════ -->
+    <section id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <span class="section-label fade-up">My Work</span>
+        <h2 id="projects-heading" class="section-heading fade-up d1">Selected <span class="gradient-text">Projects</span></h2>
+        <div class="projects-grid">
+          <article class="project-card glass fade-up">
+            <div class="project-stripe" aria-hidden="true"></div>
+            <div class="project-dot rose" aria-hidden="true"></div>
+            <h3 class="project-title">StudySync</h3>
+            <p class="project-desc">A collaborative study planner app for students to organise tasks, share notes, and track progress together.</p>
+            <div class="project-footer"><div class="project-tags"><span class="tag">React</span><span class="tag">UI/UX</span></div><span class="project-link" aria-hidden="true">↗</span></div>
+          </article>
+          <article class="project-card glass fade-up d1">
+            <div class="project-stripe" aria-hidden="true"></div>
+            <div class="project-dot violet" aria-hidden="true"></div>
+            <h3 class="project-title">NuapenthoWeather</h3>
+            <p class="project-desc">A minimalist weather dashboard pulling live API data for cities across Nuapentho, with a clean card-based UI.</p>
+            <div class="project-footer"><div class="project-tags"><span class="tag">JavaScript</span><span class="tag">REST API</span></div><span class="project-link" aria-hidden="true">↗</span></div>
+          </article>
+          <article class="project-card glass fade-up d2">
+            <div class="project-stripe" aria-hidden="true"></div>
+            <div class="project-dot fuchsia" aria-hidden="true"></div>
+            <h3 class="project-title">Portfolio v1</h3>
+            <p class="project-desc">The first iteration of this personal portfolio — a pure HTML/CSS experiment that sparked my love for design.</p>
+            <div class="project-footer"><div class="project-tags"><span class="tag">HTML/CSS</span><span class="tag">Design</span></div><span class="project-link" aria-hidden="true">↗</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════ ACHIEVEMENTS ══════════════════════ -->
+    <section id="achievements" aria-labelledby="achieve-heading">
+      <div class="achieve-inner container">
+        <div class="fade-up">
+          <span class="section-label">Highlights</span>
+          <h2 id="achieve-heading" class="section-heading">
+            Certificates &amp;<br /><span class="gradient-text">Achievements</span>
+          </h2>
+          <p class="section-sub">
+            Actively attending workshops and tech events to grow beyond the classroom. Awarded at a Microsoft-partnered Emerging Technologies event at Ajeenkya DY Patil University, Pune.
+          </p>
+          <div class="achieve-list">
+            <div class="achieve-item"><span class="achieve-bullet"></span>Microsoft Emerging Technologies Workshop — Ajeenkya DY Patil University, Pune</div>
+            <div class="achieve-item"><span class="achieve-bullet"></span>Web Development Bootcamp — Berhampur</div>
+            <div class="achieve-item"><span class="achieve-bullet"></span>UI/UX Design Sprint — Berhampur</div>
+          </div>
+        </div>
+        <div class="achieve-photo glass fade-up d2">
+          <img src="images/cert.jpg"
+               alt="Purnima KC receiving a certificate at a Microsoft Emerging Technologies event at Ajeenkya DY Patil University"
+               width="600" height="450"
+               loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════ CONTACT ══════════════════════ -->
+    <section id="contact" aria-labelledby="contact-heading">
+      <div class="contact-inner">
+        <span class="section-label fade-up">Get In Touch</span>
+        <h2 id="contact-heading" class="section-heading fade-up d1">
+          Let's build something<br /><span class="gradient-text">beautiful together.</span>
+        </h2>
+        <p class="section-sub fade-up d2" style="max-width:480px;margin:0 auto">
+          I'm always open to new projects, creative ideas, or opportunities to bring your vision to life.
+        </p>
+        <div class="contact-cards fade-up d3">
+          <a href="mailto:kcpurnima431@gmail.com" class="contact-card glass" aria-label="Send email to Purnima KC">
+            <div class="contact-icon" aria-hidden="true">✉</div>
+            desitisrishant@gmail.com
+          </a>
+          <a href="tel:+9779706952722" class="contact-card glass" aria-label="Call Purnima KC">
+            <div class="contact-icon" aria-hidden="true">📞</div>
+            +91 9853499428
+          </a>
+        </div>
+
+        <!-- Social buttons with real SVG icons -->
+        <div class="socials fade-up d4">
+          <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer"
+             class="social-btn glass" aria-label="Visit Desiti Srishant's linkedin profile">
+            <i class="fa-brands fa-linkedin fa-fade fa-xl"></i>
+            Linkedin
+          </a>
+          <a href="https://www.github.com" target="_blank" rel="noopener noreferrer"
+             class="social-btn glass" aria-label="Visit Desiti Srishant's github profile">
+            <i class="fa-brands fa-square-github fa-fade fa-xl"></i>
+            Github
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <p>© <span id="year"></span> Desiti Srishant — Crafted with love in Nuapentho</p>
+      <p>Built with <span>♥</span> by Web Developer</a></p>
+    </div>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button id="scroll-top" aria-label="Scroll to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
